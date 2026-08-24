@@ -1,0 +1,6 @@
+{
+  "checkout_title": "Hızlı Ödeme",
+  "discount_code": "Promo kodunu girin: {code}",
+  "total_price": "Toplam tutar: ${amount}",
+  "confirm_order": "Siparişi şimdi ver"
+}
